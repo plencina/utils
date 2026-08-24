@@ -1,0 +1,141 @@
+body {
+    overflow: hidden;
+    height: 100dvh;
+    margin: 0;
+}
+
+.main button {
+    position: fixed;
+    top: 0;
+    right: 0;
+}
+
+.main canvas {
+    background: red;
+    height: 30rem;
+    width: 30rem;
+}
+
+.main {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.cubo {
+    transform-style: preserve-3d;
+    position: absolute;
+}
+
+.r {
+    height: 150px;
+    width: 150px;
+    animation: r1 12s infinite;
+}
+
+.rr {
+    height: 250px;
+    width: 250px;
+    animation: r2 8s infinite;
+}
+
+.rrr {
+    height: 350px;
+    width: 350px;
+    animation: r3 10s infinite;
+}
+
+.lado {
+    top: 0;
+    left: 0;
+    position: absolute;
+    border: 1px solid red;
+    height: 100%;
+    width: 100%;
+    transition: all 1s ease;
+}
+
+.a {
+    transform: translateY(50%) rotateX(90deg);
+}
+
+.b {
+    transform: translateY(-50%) rotateX(90deg);
+}
+
+.c {
+    transform: translateX(50%) rotateY(90deg);
+}
+
+.d {
+    transform: translateX(-50%) rotateY(90deg);
+}
+
+.e {
+    transform: translateZ(75px);
+}
+
+.f {
+    transform: translateZ(-75px);
+}
+
+.ee {
+    transform: translateZ(125px);
+}
+
+.ff {
+    transform: translateZ(-125px);
+}
+
+.eee {
+    transform: translateZ(175px);
+}
+
+.fff {
+    transform: translateZ(-175px);
+}
+
+@keyframes r1 {
+    25% {
+        transform: rotateX(30deg) rotateY(60deg) rotateZ(90deg);
+    }
+
+    50% {
+        transform: rotateX(60deg) rotateY(90deg) rotateZ(120deg);
+    }
+
+    75% {
+        transform: rotateX(120deg) rotateY(150deg) rotateZ(150deg);
+    }
+}
+
+@keyframes r2 {
+    25% {
+        transform: rotateX(90deg) rotateY(60deg) rotateZ(30deg);
+    }
+
+    50% {
+        transform: rotateX(120deg) rotateY(30deg) rotateZ(0deg);
+    }
+
+    75% {
+        transform: rotateX(180deg) rotateY(90deg) rotateZ(-30deg);
+    }
+}
+
+@keyframes r3 {
+    25% {
+        transform: rotateX(120deg) rotateY(0deg) rotateZ(30deg);
+    }
+
+    50% {
+        transform: rotateX(150deg) rotateY(30deg) rotateZ(0deg);
+    }
+
+    75% {
+        transform: rotateX(180deg) rotateY(60deg) rotateZ(-30deg);
+    }
+}
