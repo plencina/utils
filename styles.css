@@ -1,29 +1,179 @@
+:root {
+    margin: 0;
+    padding: 0;
+}
+
 body {
     overflow: hidden;
-    height: 100dvh;
-    margin: 0;
-}
-
-.main button {
-    position: fixed;
-    top: 0;
-    right: 0;
-}
-
-.main canvas {
-    background: red;
-    height: 30rem;
-    width: 30rem;
-}
-
-.main {
-    height: 100%;
     width: 100%;
+    height: 100vh;
+    padding: 0;
+    margin: 0;
+    background: black;
     display: flex;
     justify-content: center;
     align-items: center;
-    position: relative;
 }
+
+#root {
+    min-width: 1rem;
+    min-height: 1rem;
+    border: 1px solid #171717;
+    display: flex;
+    gap: 5rem;
+    padding: 5rem;
+}
+
+#input {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 99;
+}
+
+#v {
+    position: fixed;
+    top: 0;
+    left: 0;
+    color: white;
+    font-size: 3rem;
+    width: 100%;
+    text-align: center;
+}
+
+.active {
+    background: red;
+    color: black !important;
+    border: red !important;
+}
+
+.result {
+    background: blue;
+    color: black !important;
+    border: blue !important;
+}
+
+.practice {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    color: white;
+}
+
+.practice input {
+    height: 1rem;
+    font-size: 1rem;
+    background: #171717;
+    color: white;
+}
+
+body canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+.buttons {
+    position: fixed;
+    top: 0;
+    right: 0;
+    display: flex;
+    flex-direction: column;
+    gap: .2rem;
+    z-index: 99;
+}
+
+.button {
+    z-index: 9;
+    background: black;
+    border: 1px solid #171717;
+    color: #202020;
+    padding: 1rem 2rem;
+}
+
+.buttons button:hover {
+    background: white;
+}
+
+.flex-x {
+    display: flex;
+    flex: 1;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    padding: 1rem;
+    z-index: 4;
+}
+
+.element {
+    height: 5rem;
+    background-color: white;
+    width: 5rem;
+}
+
+.recipient {
+    position: relative;
+    height: calc(10rem * 3.14);
+    width: 10rem;
+    border: 1px solid #171717;
+    padding: 0;
+    margin: 0;
+}
+
+.symbol {
+    padding: 0;
+    margin: 0;
+    height: 5rem;
+    width: 5rem;
+    border: 2px solid gray;
+    position: absolute;
+    color: gray;
+    font-size: 3rem;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.pos_0 {
+    top: 0;
+    left: 50%;
+    transform: translate(-50%, -50%)
+}
+
+.pos_1 {
+    top: 33%;
+    left: 0;
+    transform: translate(-50%, -50%)
+}
+
+.pos_2 {
+    top: 33%;
+    right: 0;
+    transform: translate(50%, -50%)
+}
+
+.pos_3 {
+    top: 66%;
+    left: 0;
+    transform: translate(-50%, -50%)
+}
+
+.pos_4 {
+    top: 66%;
+    right: 0;
+    transform: translate(50%, -50%)
+}
+
+.pos_5 {
+    bottom: 0;
+    left: 50%;
+    transform: translate(-50%, 50%)
+}
+
+/*
+
 
 .cubo {
     transform-style: preserve-3d;
@@ -57,6 +207,7 @@ body {
     width: 100%;
     transition: all 1s ease;
 }
+
 
 .a {
     transform: translateY(50%) rotateX(90deg);
@@ -139,3 +290,4 @@ body {
         transform: rotateX(180deg) rotateY(60deg) rotateZ(-30deg);
     }
 }
+*/
